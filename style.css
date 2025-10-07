@@ -1,0 +1,103 @@
+/* reset básico */
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Titillium Web", sans-serif;
+}
+
+/* Fundo da página */
+body {
+    background: #000000;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(255, 0, 60, 1) 50%, rgba(255, 0, 157, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* colocamos cor d=sombra e espaçamento na calculadora */
+.calculadora{
+    background-color: rgb(217, 207, 207);
+    padding: 25px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 1px 10px 14px 9px #000000;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#tela{
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    text-align: right;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.botoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.linha-botoes{
+    display: flex;
+    gap: 15px;
+}
+
+button{
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: #eaeaea;
+    color: rgb(0, 0, 0);
+    box-shadow: inset 14px 14px 22px -3px rgba(0,0,0,0.7);
+    cursor: pointer;/* ele muda o cursor do mouse ao passar encima mostrando a mãozinha que seleciona e clica nas coisas */
+    transition: all 0.2s ease; /* ele adicona uma transição ao selecionar o botão */
+    flex: 1;
+}
+
+button:hover{/* hover é usado para fazer uma ação ao passar o mouse encima do conteúdo  */
+    background-color: rgb(152, 152, 152);
+    transform: translateY(-5px);/* translate adiciona uma animação ao passar o mouse encima de um botao*/
+}
+
+button:active{/* quando o botão for clicado ele aumenta ou diminui o conteúdo selecionado*/
+    transform: scale(0.90);/* ele transforma o conteu´do seleciona confrme o seu tamanho ou escala */
+}
+
+/* mudamos as cores dos botões dos sinais de operação */
+.operador{
+    background-color: black;
+    color: white;
+}
+/* mudamos o fundo ao passar o cursor do mouse encima */
+.operador:hover{
+    background-color: rgb(205, 0, 48);
+}
+
+/* Mudamos a cor do botão cancelar/apagar */
+.botao-limpar{
+    background-color: rgb(136, 0, 0);
+    color: white;
+}
+
+/* Mudamos o fundo do botão de cancelar/apagar */
+.botao-limpar:hover{
+    background-color: rgb(209, 0, 0);
+}
+
+/* aumentamos um pouco do espaçamento do botão da nossas tecla 0 da calculadora */
+.botao-zero{
+    flex:  2;
+}
